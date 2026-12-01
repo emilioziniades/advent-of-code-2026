@@ -3,7 +3,9 @@ defmodule AocTest do
     async: true,
     parameterize: [
       %{day: 1, type: "example", expected: 186_276, testfn: &Aoc.Day01.part1/1},
-      %{day: 1, type: "input", expected: 182_499_840, testfn: &Aoc.Day01.part1/1}
+      %{day: 1, type: "input", expected: 182_499_840, testfn: &Aoc.Day01.part1/1},
+      %{day: 1, type: "example", expected: 193_050, testfn: &Aoc.Day01.part2/1},
+      %{day: 1, type: "input", expected: 138_043_584, testfn: &Aoc.Day01.part2/1}
     ]
 
   test "solution", %{day: day, type: type, expected: expected, testfn: testfn} do
