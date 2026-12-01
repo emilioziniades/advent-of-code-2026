@@ -1,9 +1,9 @@
-defmodule AdventOfCode2026.MixProject do
+defmodule Aoc.MixProject do
   use Mix.Project
 
   def project do
     [
-      app: :advent_of_code_2026,
+      app: :aoc,
       version: "0.1.0",
       elixir: "~> 1.18",
       start_permanent: Mix.env() == :prod,
