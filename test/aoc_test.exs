@@ -2,16 +2,18 @@ defmodule AocTest do
   use ExUnit.Case,
     async: true,
     parameterize: [
-      %{day: 1, type: "example", expected: 186_276, testfn: &Aoc.Day01.part1/1},
-      %{day: 1, type: "input", expected: 182_499_840, testfn: &Aoc.Day01.part1/1},
-      %{day: 1, type: "example", expected: 193_050, testfn: &Aoc.Day01.part2/1},
-      %{day: 1, type: "input", expected: 138_043_584, testfn: &Aoc.Day01.part2/1}
+      %{day: 1, type: :example, expected: 186_276, testfn: &Aoc.Day01.part1/1},
+      %{day: 1, type: :input, expected: 182_499_840, testfn: &Aoc.Day01.part1/1},
+      %{day: 1, type: :example, expected: 193_050, testfn: &Aoc.Day01.part2/1},
+      %{day: 1, type: :input, expected: 138_043_584, testfn: &Aoc.Day01.part2/1},
+      %{day: 2, type: :example, expected: 16, testfn: &Aoc.Day02.part1/1},
+      %{day: 2, type: :input, expected: 3582, testfn: &Aoc.Day02.part1/1}
     ]
 
   test "solution", %{day: day, type: type, expected: expected, testfn: testfn} do
     path = "data/#{type}/day#{Integer.to_string(day) |> String.pad_leading(2, "0")}.txt"
 
-    if !File.exists?(path) && type == "input" do
+    if type == :input && !File.exists?(path) do
       File.mkdir("data/input")
 
       aoc_cookie =
