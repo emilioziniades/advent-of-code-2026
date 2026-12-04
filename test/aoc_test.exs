@@ -9,7 +9,8 @@ defmodule AocTest do
       %{day: 2, type: :input, expected: 3582, testfn: &Aoc.Day02.part1/1},
       %{day: 2, type: :input, expected: 5695, testfn: &Aoc.Day02.part2/1},
       %{day: 3, type: :input, expected: 279, testfn: &Aoc.Day03.part1/1},
-      %{day: 3, type: :input, expected: 1110, testfn: &Aoc.Day03.part2/1}
+      %{day: 3, type: :input, expected: 1110, testfn: &Aoc.Day03.part2/1},
+      %{day: 4, type: :example, expected: 16, testfn: &Aoc.Day04.part1/1}
     ]
 
   test "solution", %{day: day, type: type, expected: expected, testfn: testfn} do
